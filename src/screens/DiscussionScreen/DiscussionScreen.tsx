@@ -1,28 +1,28 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import AppTextInput from '@components/basic/inputs/app_text_input'
+import ItemFooter from '@components/ItemFooter'
 import colors from '@config/colors'
+import { NavigationProp, ParamListBase } from '@react-navigation/native'
+import { SocketRoom } from '@Types/chat.types'
+import { formatDateTime } from '@utils/format'
+import { exit } from '@utils/general'
+import { t } from 'i18next'
 import { ArrowLeft, SendHorizontal } from 'lucide-react-native'
 import React from 'react'
+import { Controller } from 'react-hook-form'
 import {
-  View,
-  Text,
-  TouchableOpacity,
+  FlatList,
   Image,
   ImageSourcePropType,
   KeyboardAvoidingView,
   Platform,
-  FlatList,
+  Text,
+  TouchableOpacity,
+  View,
 } from 'react-native'
-import { NavigationProp, ParamListBase } from '@react-navigation/native'
-import { SocketRoom } from '@Types/chat.types'
-import styles from './style'
-import { useDiscussionScreenPresenter } from './DiscussionScreen.presenter'
-import { formatDateTime } from '@utils/format'
-import { Controller } from 'react-hook-form'
 import { Avatar } from 'react-native-paper'
-import ItemFooter from '@components/ItemFooter'
-import { t } from 'i18next'
-import { exit } from '@utils/general'
+import { useDiscussionScreenPresenter } from './DiscussionScreen.presenter'
+import styles from './style'
 
 const DiscussionScreen: React.FC<{
   navigation: NavigationProp<ParamListBase>
