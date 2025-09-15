@@ -1,0 +1,2 @@
+import VendorTypeSelectionScreen from './VendorTypeSelectionScreen'
+export default VendorTypeSelectionScreen

@@ -1,0 +1,2 @@
+import SellerFiscalesRegistration from './SellerFiscalesRegistration'
+export default SellerFiscalesRegistration

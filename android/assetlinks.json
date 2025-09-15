@@ -1,0 +1,56 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dz.buysell.dev",
+      "sha256_cert_fingerprints": [
+        "10:28:16:83:b7:e8:b4:21:2d:61:3a:54:81:42:c8:9b:93:7d:21:eb:0f:b3:6e:21:d2:29:dd:7a:05:d1:a7:7c"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "web",
+      "site": ""
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dz.buysell.dev",
+      "sha256_cert_fingerprints": [
+        "10:28:16:83:b7:e8:b4:21:2d:61:3a:54:81:42:c8:9b:93:7d:21:eb:0f:b3:6e:21:d2:29:dd:7a:05:d1:a7:7c"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dz.buysell.staging",
+      "sha256_cert_fingerprints": [
+        "d9:24:24:18:4a:1f:ff:03:ba:e2:e8:84:6e:9f:e0:4e:ae:33:c7:c5"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "web",
+      "site": ""
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dz.buysell.staging",
+      "sha256_cert_fingerprints": [
+        "d9:24:24:18:4a:1f:ff:03:ba:e2:e8:84:6e:9f:e0:4e:ae:33:c7:c5"
+      ]
+    }
+  }
+]

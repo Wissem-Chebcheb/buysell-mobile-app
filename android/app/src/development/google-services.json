@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "583316647935",
+    "project_id": "buysell-dev-b67ee",
+    "storage_bucket": "buysell-dev-b67ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:583316647935:android:076389750ca541706441ca",
+        "android_client_info": {
+          "package_name": "dz.buysell.dev"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "583316647935-jm9ic5jk51sagkkkth13kicb8jgs7imh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "dz.buysell.dev",
+            "certificate_hash": "6bd587b476cc7d0ae463fbfca66ed4c668c00cc8"
+          }
+        },
+        {
+          "client_id": "583316647935-lvugc28rshp3lkp11cjb25l3d54c531j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtsly16b93II1-116zfu9b2AmRiTjQwfI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "583316647935-lvugc28rshp3lkp11cjb25l3d54c531j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

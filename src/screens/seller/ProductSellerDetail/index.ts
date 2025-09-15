@@ -1,0 +1,2 @@
+import ProductSellerDetailScreen from './ProductSellerDetailScreen'
+export default ProductSellerDetailScreen

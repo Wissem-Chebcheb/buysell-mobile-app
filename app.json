@@ -1,0 +1,9 @@
+{
+  "name": "buysell",
+  "displayName": "buysell",
+  "extra": {
+    "eas": {
+      "projectId": "2b457415-c3c7-4dfd-a5c3-caa297161a48"
+    }
+  }
+}

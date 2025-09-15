@@ -1,0 +1,113 @@
+import { StyleSheet } from 'react-native'
+import colors from '@colors'
+import fonts from '@config/fonts'
+
+export default StyleSheet.create({
+  UserInfoRegistration: {
+    display: 'flex',
+    flexGrow: 1,
+    flexDirection: 'column',
+    alignItems: 'stretch',
+    paddingHorizontal: 30,
+    paddingVertical: 30,
+    width: '100%',
+    gap: 20,
+    justifyContent: 'space-between',
+  },
+
+  headerContainer: {
+    display: 'flex',
+    flexDirection: 'column',
+    alignItems: 'center',
+    gap: 40,
+  },
+
+  inputsContainer: {
+    display: 'flex',
+    flexDirection: 'column',
+    alignItems: 'stretch',
+    gap: 20,
+    alignSelf: 'stretch',
+  },
+  birthDateButton: {
+    maxHeight: 55,
+    height: 55,
+    borderRadius: 8,
+    backgroundColor: colors.white,
+    alignItems: 'center',
+    justifyContent: 'flex-start',
+    borderWidth: 1.5,
+    borderColor: colors.dividerColor,
+    borderStyle: 'solid',
+    gap: 15,
+    paddingHorizontal: 12,
+  },
+  birthDateButtonText: {
+    color: colors.goodBlack,
+    fontSize: 14,
+    fontFamily: fonts.Inter_Medium,
+    fontWeight: '500',
+  },
+  genderContainer: {
+    flex: 1,
+    gap: 15,
+    flexDirection: 'row',
+    alignItems: 'center',
+    width: '100%',
+    justifyContent: 'space-between',
+  },
+  footContainer: {
+    flexDirection: 'column',
+    alignItems: 'stretch',
+    gap: 15,
+    alignSelf: 'stretch',
+  },
+  tipContainer: {
+    display: 'flex',
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    width: '100%',
+    flex: 1,
+  },
+  tipFooter: {
+    display: 'flex',
+    flexDirection: 'row',
+    alignItems: 'center',
+    // flexWrap: 'wrap',
+    width: '100%',
+    justifyContent: 'flex-start',
+  },
+  tipText: {
+    color: colors.drak,
+    fontSize: 12,
+    maxWidth: '70%',
+    lineHeight: 20,
+    fontWeight: '400',
+  },
+  actionText: {
+    color: colors.primary,
+    fontSize: 12,
+    lineHeight: 20,
+    fontWeight: '400',
+    textDecorationLine: 'underline',
+    textDecorationColor: colors.primary,
+    textDecorationStyle: 'solid',
+  },
+  dropdownCustomButtonStyle: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'flex-start',
+    paddingHorizontal: 0,
+    width: '100%',
+    height: 55,
+    maxHeight: 55,
+  },
+  dropdownCustomButtonTextStyle: {
+    textAlign: 'left',
+    color: colors.goodBlack,
+    opacity: 0.9,
+    fontSize: 14,
+    fontWeight: '600',
+    fontFamily: fonts.Inter_Medium,
+  },
+})

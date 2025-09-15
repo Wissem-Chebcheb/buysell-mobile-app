@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Buysell</string>
+   <string name="facebook_app_id">790780779151390</string>
+    <string name="facebook_client_token">b12eb6a05da310a81bd1cde3881ada21</string>
+    <string name="fb_login_protocol_scheme">fb790780779151390</string>
+    <string name="asset_statements" translatable="false">[{ \"include\": \"https://deeplink-test-buysell.web.app/.well-known/assetlinks.json\" }]</string>
+
+</resources>

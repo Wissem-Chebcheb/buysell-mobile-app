@@ -1,0 +1,3 @@
+import DeleteFileConfirmationBottomSheet from './DeleteConfirmationButtomSheet'
+
+export default DeleteFileConfirmationBottomSheet

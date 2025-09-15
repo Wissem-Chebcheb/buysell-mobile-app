@@ -1,0 +1,2 @@
+import SellerInformationRegistration from './SellerInformationRegistration'
+export default SellerInformationRegistration

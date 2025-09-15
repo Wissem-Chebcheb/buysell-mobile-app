@@ -1,0 +1,148 @@
+import colors from '@config/colors'
+import { wp } from '@utils/constants'
+import { StyleSheet } from 'react-native'
+
+export default StyleSheet.create({
+  MainContainer: {
+    flex: 1,
+    backgroundColor: colors.backgroundColor,
+    gap: 20,
+  },
+  actionsContainer: {
+    paddingHorizontal: 16,
+    flexDirection: 'row',
+    justifyContent: 'flex-end',
+    gap: 20,
+  },
+  listContainer: {
+    flex: 1,
+    backgroundColor: colors.white,
+    padding: 16,
+    gap: 10,
+  },
+  headerText: {
+    fontSize: 16,
+    lineHeight: 24,
+    fontFamily: 'Inter-Bold',
+    color: colors.drak,
+  },
+  header: {
+    paddingHorizontal: 16,
+    flexDirection: 'row',
+    width: '100%',
+    minHeight: '10%',
+    backgroundColor: colors.white,
+    alignItems: 'center',
+    justifyContent: 'space-between',
+  },
+  menuContainer: {
+    flex: 1,
+    backgroundColor: colors.white,
+    borderWidth: 1,
+    borderRadius: 50,
+    borderColor: colors.tagBorders,
+    paddingVertical: 4,
+    paddingHorizontal: 5,
+    alignItems: 'center',
+    maxHeight: 32,
+    maxWidth: 32,
+  },
+  container: {
+    flexDirection: 'column',
+    backgroundColor: colors.white,
+    padding: 16,
+    borderRadius: 8,
+    borderColor: colors.tagBorders,
+    borderWidth: 1,
+    gap: 10,
+  },
+  buttonText: {
+    fontSize: 12,
+    fontFamily: 'Inter-Regular',
+    color: colors.drak,
+  },
+  actionButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 5,
+    paddingVertical: 5,
+    paddingHorizontal: 10,
+    borderColor: '#FF8900',
+    borderWidth: 1,
+    borderRadius: 20,
+  },
+  owner: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 5,
+    paddingVertical: 5,
+    paddingHorizontal: 10,
+  },
+  buttonsContainer: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+  },
+  descriptionText: {
+    color: colors.drak,
+    fontFamily: 'Inter-Regular',
+    fontSize: 12,
+    lineHeight: 20,
+  },
+  titleText: {
+    color: '#2C2C2C',
+    fontFamily: 'Inter-Bold',
+    fontSize: 12,
+    lineHeight: 20,
+  },
+  contentContainer: {
+    gap: 5,
+    flex: 1,
+  },
+  img: {
+    // aspectRatio: 1.5,
+    height: 64,
+    width: 64,
+    borderRadius: 6,
+  },
+  infoContainer: {
+    flex: 1,
+    width: '100%',
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    gap: 5,
+  },
+  content: {
+    flexDirection: 'row',
+    flex: 1,
+    width: '100%',
+    columnGap: 10,
+  },
+  loadingContainer: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  emptyContainer: {
+    flex: 1,
+    alignItems: 'center',
+    padding: 15,
+    gap: 15,
+    justifyContent: 'center',
+  },
+  textStyle: {
+    color: colors.primary,
+    fontFamily: 'Inter-Bold',
+    fontSize: 14,
+    lineHeight: 20,
+  },
+  btnStyle: {
+    borderColor: colors.primary,
+    borderWidth: 1,
+  },
+  searchSection: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingHorizontal: wp(5),
+  },
+})

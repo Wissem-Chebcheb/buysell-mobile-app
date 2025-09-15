@@ -1,0 +1,2 @@
+import SuccessfulEnterpriseRegistrationScreen from './SuccessfulEnterpriseRegistrationScreen'
+export default SuccessfulEnterpriseRegistrationScreen

@@ -1,0 +1,42 @@
+{
+  "compilerOptions": {
+    "allowSyntheticDefaultImports": true,
+    "jsx": "react-native",
+    "lib": ["dom", "esnext"],
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "noEmit": true,
+    "target": "es6",
+    "skipLibCheck": true,
+    "noImplicitAny": false,
+    "resolveJsonModule": true,
+    "strict": false,
+    "baseUrl": "./src/",
+    "paths": {
+      "*": ["node_modules/*"],
+      "@components/*": ["./components/*"],
+      "@buttons/*": ["./components/basic/buttons/*"],
+      "@containers/*": ["./components/containers/*"],
+      "@navigation/*": ["./navigation/*"],
+      "@screens/*": ["./screens/*"],
+      "@assets/*": ["./assets/*"],
+      // "@libs/*": ["src/renderer/libs/*"],
+      "@config/*": ["./config/*"],
+      // "@helpers/*": ["src/renderer/utils/helpers/*"],
+      "@modals/*": ["./components/containers/modals/*"],
+      "@toSvg/*": ["./assets/svg/*"],
+      "@toPng/*": ["./assets/pictures/*"],
+      "@api/*": ["./services/api/*"],
+      "@colors": ["./config/colors.ts"],
+      "@fonts": ["./config/fonts.ts"],
+      "@routes": ["./navigation/routes.ts"],
+      "@services/*": ["./services/*"],
+      "@stores/*": ["./services/zustand/*"],
+      "@Types/*": ["./types/*"],
+      "@i18n/*": ["./i18n/*"],
+      "@utils/*": ["./utils/*"],
+      "@hooks/*": ["./hooks/*"]
+    }
+  },
+  "extends": "@react-native/typescript-config/tsconfig.json"
+}

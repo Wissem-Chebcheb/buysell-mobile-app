@@ -1,0 +1,3 @@
+import DeliveryPersonalMutationScreen from './DeliveryPersonalMutationScreen'
+
+export default DeliveryPersonalMutationScreen

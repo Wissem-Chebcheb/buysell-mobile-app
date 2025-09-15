@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "297037356392",
+    "project_id": "buysell-ppr",
+    "storage_bucket": "buysell-ppr.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:297037356392:android:f7189789ad75670c360add",
+        "android_client_info": {
+          "package_name": "dz.buysell.staging"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "297037356392-u8tr1uf623epemsafhinfg08h8n225jb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "dz.buysell.staging",
+            "certificate_hash": "d92424184a1fff03bae2e8846e9fe04eae33c7c5"
+          }
+        },
+        {
+          "client_id": "297037356392-glejms0p4pi3m1r8atrr3sk0s5ia25uc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGBh8jQf7HvK_9urK7ko-GfbibOFbkczI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "297037356392-glejms0p4pi3m1r8atrr3sk0s5ia25uc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "297037356392-etjdc8r452dh4i2fue4k5thjcglchkk5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "dz.buysell.staging"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

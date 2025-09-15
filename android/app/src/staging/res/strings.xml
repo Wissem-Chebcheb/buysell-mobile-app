@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Buysell Stage</string>
+   <string name="facebook_app_id">283099197746118</string>
+    <string name="facebook_client_token">ca0a9a51f60b879763dc81d668fa24be</string>
+    <string name="fb_login_protocol_scheme">fb283099197746118</string>
+
+</resources>
