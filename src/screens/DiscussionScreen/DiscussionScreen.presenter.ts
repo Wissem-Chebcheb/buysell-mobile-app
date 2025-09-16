@@ -1,4 +1,5 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
+import { useAlerts } from '@hooks/useAlerts'
 import { useAppSelector } from '@services/redux/hooks'
 import { Message, SocketRoom } from '@Types/chat.types'
 import { logError } from '@utils/firebase'
@@ -28,6 +29,24 @@ export const useDiscussionScreenPresenter = ({
   const onSubmit = async (data: any) => {
     sendMessage(currentRoom, data.message)
   }
+  const { alertRefetch } = useAlerts()
+
+  const handleMessages = useCallback((newMessages: Message[]) => {
+    if (newMessages.length === 0) {
+      setLoading(false)
+      setHasNext(false)
+    }
+    setMessages((prev) => {
+      const unique = newMessages.filter(
+        (msg) => !prev.some((prevMsg) => prevMsg.id === msg.id)
+      )
+      return [...unique, ...prev].sort(
+        (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
+      )
+    })
+    alertRefetch()
+  }, [])
+
   useEffect(() => {
     const timer = setTimeout(() => {
       inputRef.current?.focus()
@@ -60,21 +79,6 @@ export const useDiscussionScreenPresenter = ({
       socketRef?.current?.off('error')
     }
   }, [socketRef, page, currentRoom?.id])
-
-  const handleMessages = useCallback((newMessages: Message[]) => {
-    if (newMessages.length === 0) {
-      setLoading(false)
-      setHasNext(false)
-    }
-    setMessages((prev) => {
-      const unique = newMessages.filter(
-        (msg) => !prev.some((prevMsg) => prevMsg.id === msg.id)
-      )
-      return [...unique, ...prev].sort(
-        (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
-      )
-    })
-  }, [])
 
   const sendMessage = (room: SocketRoom, input: string) => {
     input = input.trim()

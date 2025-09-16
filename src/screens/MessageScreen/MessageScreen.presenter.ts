@@ -1,12 +1,12 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { useFocusEffect } from '@react-navigation/native'
 import { useAppSelector } from '@services/redux/hooks'
+import { RoomsRes, SocketRoom } from '@Types/chat.types'
+import { logError } from '@utils/firebase'
+import { isEqual } from '@utils/general'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import Config from 'react-native-config'
 import { io, Socket } from 'socket.io-client'
-import { isEqual } from '@utils/general'
-import { RoomsRes, SocketRoom } from '@Types/chat.types'
-import { logError } from '@utils/firebase'
 
 export const useMessageScreenPresenter = () => {
   const token = useAppSelector((state) => state.auth.tokens?.accessToken?.token)
